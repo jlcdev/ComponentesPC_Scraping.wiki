@@ -44,7 +44,6 @@ pip3 install requests
 pip3 install beautifulsoup
 pip install pandas
 pip3 instal selenium
-
 ```
 ------------------------------------------------------------------------------------------------
 DETALLE DEL PROCESO: El proceso de Scraping de los dos Web Sites mencionados consta de scripts que se ejecutan de forma separada, generando un dataset parcial relativo al proveedor y al momento de la ejecución. Adicionalmente, crea una carpeta _image_ en la directorio actual donde se almacenan las imágenes correspondientes a los productos organizados en sub-carpetas por categoría.
@@ -124,7 +123,6 @@ pip3 install requests
 pip3 install beautifulsoup
 pip install pandas
 pip3 instal selenium
-
 ```
 ------------------------------------------------------------------------------------------------
 PROCESS DETAIL: Web Scraping process of the 2 mentioned Web Sites has to be launched by running each script independently. Every script will generated a csv file corresponding to the dataSet generated for that particular company and timeStamp.  Aditionally, creates an image folder with all product images downloaded organized in categories sub-folders.
