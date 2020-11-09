@@ -6,8 +6,6 @@
 ## Descripción
 Este proyecto corresponde a la Práctica 1 de WEB SCRAPING de la asignatura "_Tipología y ciclo de vida de los datos_" del máster de "_Ciencia de datos_" de la Universitat Oberta de Catalunya (UOC).
 
-Enlace al Github de José María Cano: https://github.com/jcanoh/ComponentesPC_Scraping
-
 Aplica técnicas de WEB SCRAPING en Python para generar un dataSet (en formato csv) como resultado de extraer productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
@@ -24,7 +22,9 @@ Las categorías que se consideran son:
 
 
 ## Miembros del Equipo
-Los miembros del equipo son Javier López Calderón y José M Cano Hernández.
+
+* Javier López Calderón
+* José M Cano Hernández - https://github.com/jcanoh/ComponentesPC_Scraping
 
 ## Carpetas y Ficheros - Contenido
 La estructura de directorios y ficheros es:
@@ -90,8 +90,6 @@ Destacamos las siguientes:
 ## Description
 This project corresponds to Assignment 1 related to WEB SCRAPING in "Data Tipology" subject which is part od Data Science Master in "Universitat Oberta de Catalunya (UOC)" university.
 
-Link to José María Cano repository: https://github.com/jcanoh/ComponentesPC_Scraping
-
 Web Scraping techniques are applied in Python in order to generate a dataSet (csv format) as a result of collecting PC Parts products that can be found in these providers Web Sites:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
@@ -108,7 +106,9 @@ Categories that are considered are (in Spanish):
 
 
 ## Team members
-Team members are Javier López Calderón & José M Cano Hernández.
+
+* Javier López Calderón
+* José M Cano Hernández - https://github.com/jcanoh/ComponentesPC_Scraping
 
 ## Folders & Files - Content
 * 	dataSet Folder that contains dataSet file (**dataset.csv** in csv format). It comprises of a unified version of some parcial dataSets generated per each Site after running scripts.
