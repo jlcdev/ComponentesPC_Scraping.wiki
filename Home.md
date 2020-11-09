@@ -89,6 +89,9 @@ Destacamos las siguientes:
 
 ## Description
 This project corresponds to Assignment 1 related to WEB SCRAPING in "Data Tipology" subject which is part od Data Science Master in "Universitat Oberta de Catalunya (UOC)" university.
+
+Link to José María Cano repository: https://github.com/jcanoh/ComponentesPC_Scraping
+
 Web Scraping techniques are applied in Python in order to generate a dataSet (csv format) as a result of collecting PC Parts products that can be found in these providers Web Sites:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
