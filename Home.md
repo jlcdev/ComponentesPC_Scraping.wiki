@@ -4,7 +4,10 @@
 ## Español
 
 ## Descripción
-Este proyecto corresponde a la Práctica 1 de WEB SCRAPING de la asignatura "_Tipología y ciclo de vida de los datos_" del máster de "_Ciencia de datos_" de la Universitat Oberta de Catalunya (UOC). 
+Este proyecto corresponde a la Práctica 1 de WEB SCRAPING de la asignatura "_Tipología y ciclo de vida de los datos_" del máster de "_Ciencia de datos_" de la Universitat Oberta de Catalunya (UOC).
+
+Enlace al Github de José María Cano: https://github.com/jcanoh/ComponentesPC_Scraping
+
 Aplica técnicas de WEB SCRAPING en Python para generar un dataSet (en formato csv) como resultado de extraer productos relativos a Componentes de PC que se pueden obtener de los siguientes proveedores:
 * 	PC Componentes (https://www.pccomponentes.com/)
 * 	PC Box (https://www.pcbox.com/)
